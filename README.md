@@ -74,13 +74,16 @@ Team 04
 
 This project is developed collaboratively by six team members, with each member responsible for a specific module of the system.
 
-| Member Name | Student ID |
-|:---|:---|
-| Jannati Anisha Bonna | 2633012642 |
-| Zara Mamnoon | 2633348642 |
-| Jinnat Jahan Juthi | 2633619042 |
-| Sanjida Rahman Barsha | 2631266042 |
-| Elma Shahrin Khan | 2631487042 |
+### Team Members & Responsibilities
+
+| Name | Student ID | Module |
+|:---|:---:|:---|
+| Jinnat Jahan Juthi | 2633619042 | |
+| Sanjida Rahman Barsha | 2631266042 | |
+| Zara Mamnoon | 2633348642 | |
+| Jannati Anisha Bonna | 2633012642 | |
+| Elma Shahrin Khan | 2631487042 | |
+| S. M. Nahiyan Rahman Akib | 2622457042 | |
 
 
 
