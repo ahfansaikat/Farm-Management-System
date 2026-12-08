@@ -87,6 +87,17 @@ This project is developed collaboratively by six team members, with each member 
 | Elma Shahrin Khan | 2631487042 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | S. M. Nahiyan Rahman Akib | 2622457042 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 
+### Team Members & Responsibilities
+
+| **Name** | **Student ID** | **Module / Responsibility** |
+|:---|:---:|:---|
+| Jinnat Jahan Juthi | 2633619042 | |
+| Sanjida Rahman Barsha | 2631266042 | |
+| Zara Mamnoon | 2633348642 | |
+| Jannati Anisha Bonna | 2633012642 | |
+| Elma Shahrin Khan | 2631487042 | |
+| S. M. Nahiyan Rahman Akib | 2622457042 | |
+
 
 
 
