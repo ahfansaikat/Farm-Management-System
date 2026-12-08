@@ -1,9 +1,9 @@
 # Farm-Management-System
 A simple and efficient Farm Management System built using C programming language.
-🏋️ Smart Gym Management System
+## Smart Gym Management System
 
 Making Gym Operations Smarter, Simpler, and More Organized.
-About the Project
+### About the Project
 
 Our project aims to transform traditional gym management into a smarter, simpler, and more organized experience through a C-based system.
 
@@ -11,7 +11,7 @@ The Smart Gym Management System is designed to bring essential gym operations to
 
 Our goal is to make gym management easier for both gym administrators and members.
 
-✨ Key Features
+ #### Key Features
 
 1. Member Registration
 
