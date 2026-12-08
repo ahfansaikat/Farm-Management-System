@@ -68,7 +68,7 @@ We also aim to include additional features to make the system more useful:
 * IDE: Code::Blocks / Visual Studio Code
 * Concepts: Functions, Arrays, Structures, Loops, Conditional Statements, and File Handling.
 
-👥 Team Members
+###### Team Members
 
 Team 04
 
