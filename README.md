@@ -76,13 +76,14 @@ This project is developed collaboratively by six team members, with each member 
 
 ### Team Members & Responsibilities
 
-Name                              Student ID       Module / Responsibility
-Jinnat Jahan Juthi                2633619042       -
-Sanjida Rahman Barsha             2631266042       -
-Zara Mamnoon                      2633348642       -
-Jannati Anisha Bonna              2633012642       -
-Elma Shahrin Khan                 2631487042       -
-S. M. Nahiyan Rahman Akib         2622457042       -
+| Name | Student ID | Module |
+|:---|:---:|:---|
+| Jinnat Jahan Juthi | 2633619042 | &nbsp; |
+| Sanjida Rahman Barsha | 2631266042 | &nbsp; |
+| Zara Mamnoon | 2633348642 | &nbsp; |
+| Jannati Anisha Bonna | 2633012642 | &nbsp; |
+| Elma Shahrin Khan | 2631487042 | &nbsp; |
+| S. M. Nahiyan Rahman Akib | 2622457042 | &nbsp; |
 
 
 
