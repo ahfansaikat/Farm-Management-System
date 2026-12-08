@@ -68,7 +68,21 @@ We also aim to include additional features to make the system more useful:
 * IDE: Code::Blocks / Visual Studio Code
 * Concepts: Functions, Arrays, Structures, Loops, Conditional Statements, and File Handling.
 
+
+### Team Members & Responsibilities
+
+| Name | Student ID | Module / Responsibility |
+|:---|:---:|:---|
+| Jinnat Jahan Juthi | 2633619042 | |
+| Sanjida Rahman Barsha | 2631266042 | |
+| Zara Mamnoon | 2633348642 | |
+| Jannati Anisha Bonna | 2633012642 | |
+| Elma Shahrin Khan | 2631487042 | |
+| S. M. Nahiyan Rahman Akib | 2622457042 | |
+
 ###### Team Members
+
+
 
 Team 04
 
