@@ -77,7 +77,7 @@ This project is developed collaboratively by six team members, with each member 
 ### Team Members & Responsibilities
 
 |    Name    |   Student ID  |    Module     |
-|:---|:---:|:---|
+| :---  | :---: | :---  |
 | Jinnat Jahan Juthi | 2633619042 | |
 | Sanjida Rahman Barsha | 2631266042 | |
 | Zara Mamnoon | 2633348642 | |
