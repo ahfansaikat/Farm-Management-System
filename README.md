@@ -53,7 +53,7 @@ Our goal is to make gym management easier for both gym administrators and member
 * Display member information
 * Navigate through different modules
 
-🚀 Smart Fitness Features
+##### Smart Fitness Features
 
 We also aim to include additional features to make the system more useful:
 
@@ -62,7 +62,7 @@ We also aim to include additional features to make the system more useful:
 * Automatic Payment Calculator: Calculate final payments after applying discounts.
 * Gym Feedback: Allow members to share feedback about gym services.
 
-🛠️ Technologies Used
+###### Technologies Used
 
 * Programming Language: C
 * IDE: Code::Blocks / Visual Studio Code
