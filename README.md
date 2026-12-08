@@ -76,6 +76,7 @@ Team 04
 This project is developed collaboratively by six team members, with each member responsible for a specific module of the system.
 
 Member	Responsibility
+
 Member 1	Jahan Juthi
 
 Member 2	Payment Management
