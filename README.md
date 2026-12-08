@@ -76,11 +76,16 @@ Team 04
 This project is developed collaboratively by six team members, with each member responsible for a specific module of the system.
 
 Member	Responsibility
-Member 1	Member Registration
+Member 1	Jahan Juthi
+
 Member 2	Payment Management
+
 Member 3	Trainer Management
+
 Member 4	Workout Schedule
+
 Member 5	Attendance Management
+
 Member 6	Main Menu & Search
 
 🎯 Project Goal
