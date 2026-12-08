@@ -75,18 +75,17 @@ Team 04
 This project is developed collaboratively by six team members, with each member responsible for a specific module of the system.
 
 Member	Responsibility
+Jannati Anisha Bonna - 2633012642
 
-Member 1	Jahan Juthi
+Zara Mamnoon         - 2633348642
 
-Member 2	Payment Management
+Jinnat Jahan Juthi   - 2633619042
 
-Member 3	Trainer Management
 
-Member 4	Workout Schedule
+Sanjida Rahman Barsha - 2631266042
 
-Member 5	Attendance Management
+Elma Shahrin Khan     - 2631487042
 
-Member 6	Main Menu & Search
 
 🎯 Project Goal
 
