@@ -75,16 +75,17 @@ Team 04
 This project is developed collaboratively by six team members, with each member responsible for a specific module of the system.
 
 Member	Responsibility
-Jannati Anisha Bonna - 2633012642
 
-Zara Mamnoon         - 2633348642
+Jannati Anisha Bonna   -  2633012642
 
-Jinnat Jahan Juthi   - 2633619042
+Zara Mamnoon           -  2633348642
+
+Jinnat Jahan Juthi     -  2633619042
 
 
-Sanjida Rahman Barsha - 2631266042
+Sanjida Rahman Barsha  -  2631266042
 
-Elma Shahrin Khan     - 2631487042
+Elma Shahrin Khan      -  2631487042
 
 
 🎯 Project Goal
